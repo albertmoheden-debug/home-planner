@@ -1,0 +1,49 @@
+name: Where did you get stuck?
+description: Something was confusing, broke, or took too long. Short is fine.
+title: "Stuck: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+      placeholder: e.g. put my sofa against the long wall in the living room
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+      description: What you saw, or what the AI said. A screenshot helps (no private photos needed).
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step?
+      options:
+        - Setup (START.md)
+        - Floor plan and walls
+        - Products and furniture
+        - Moving furniture
+        - Measuring
+        - Cameras and walking
+        - Variants or materials
+        - Pictures from photos
+        - Rendering
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: stopped
+    attributes:
+      label: Did you get past it?
+      options:
+        - "Yes, by myself"
+        - "Yes, the AI helped"
+        - "No, I gave up on this"
+  - type: input
+    id: versions
+    attributes:
+      label: Versions (the AI can fill this in)
+      placeholder: Home Planner 0.10.1, Blender 5.3, Claude Code

@@ -1,0 +1,17 @@
+# Private material: floor plans, photos, .blend files, makers' models. Never commit.
+private/
+*.blend
+*.blend1
+*.blend2
+*.glb
+*.gltf
+*.usdz
+*.fbx
+
+# Build and test output
+dist/
+renders/
+examples/*.png
+__pycache__/
+*.pyc
+.venv/
