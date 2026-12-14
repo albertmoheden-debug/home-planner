@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.18.1 (2026-12-14)
+
+- **Setup skips a Blender that will not start:** a half-unpacked or broken Blender on the
+  computer no longer stops setup; the next Blender found is used.
+
 ## v0.18.0 (2026-12-12)
 
 - **Open hand-built doors:** choose a door leaf someone modelled (a wardrobe door, a room door,

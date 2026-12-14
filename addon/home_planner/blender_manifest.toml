@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "home_planner"
-version = "0.18.0"
+version = "0.18.1"
 name = "Home Planner"
 tagline = "Plan a home from floor plan to furniture, with an AI in the chat"
 maintainer = "Home Planner contributors"
