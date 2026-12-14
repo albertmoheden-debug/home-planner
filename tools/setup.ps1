@@ -56,7 +56,8 @@ function WingetInstall($id, $what) {
     $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [Environment]::GetEnvironmentVariable("Path", "User")
 }
 function BlenderVersion($exe) {
-    $out = & $exe --version 2>$null | Select-Object -First 1
+    # A Blender that will not start (half-unpacked, broken install) counts as no Blender.
+    try { $out = & $exe --version 2>$null | Select-Object -First 1 } catch { return $null }
     if ($out -match "Blender (\d+)\.(\d+)") { return [version]"$($Matches[1]).$($Matches[2])" }
     return $null
 }
